@@ -7,6 +7,7 @@ namespace ConsoleApp14
     public class CV
     {
         public Guid Id { get; set; }
+        public Guid WorkerId { get; set; }
         public string? Specialty { get; set; }
         public string? School { get; set; }
         public double UniversityAdmissionScore { get; set; }
